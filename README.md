@@ -31,18 +31,35 @@ and receive a study recommendation based on the deadline and difficulty.
 1. Install [Android Studio](https://developer.android.com/studio/).
 2. Clone the repository:
    ```bash
-   git clone
-   https://github.com/faridimran2005/SmartStudyPlanner.git
+   git clone https://github.com/faridimran2005/SmartStudyPlanner.git
+   
 3. Open **Android Studio** and select **File > Open**.
 4. Choose the **`SmartStudyPlanner`** project folder and wait for **Gradle Sync** to finish.
 5. Run the application on an Android emulator or physical device (or generate the final APK via **Build > Build Bundle(s) / APK(s) > Build APK(s)**).
 6. Ensure no passwords, API tokens, signing keys, or sensitive secrets are included in the repository or submission files.
 
-## Testing Summary (TC01–TC08)
-All 8 test cases (4 normal, 2 boundary, and 2 invalid input cases) are executed directly on the running application and documented with input, expected result, actual result, and pass/fail status:
-- **TC01–TC04 (Normal Cases):** Valid assignment inputs across different subjects, deadlines, study hours, and difficulty levels produce accurate outputs and persist to history.
-- **TC05–TC06 (Boundary Cases):** Minimum/maximum valid study hour boundaries (`1` and `24`) and edge deadline/input conditions are handled accurately.
-- **TC07–TC08 (Invalid Input Cases):** Blank assignment name or out-of-range/invalid study hours trigger clear validation feedback without crashing or saving invalid records.
+## Processing Rules & Testing Evidence
+
+### Core Processing & Validation Rules
+- **Input Validation Rule:** Rejects blank assignment names or missing deadlines, and checks that **Study Hours** is a valid integer within **`1–24`**; shows specific guidance without crashing the app or saving invalid entries.
+- **Remaining Days / Time Rule:** Calculates remaining days between the current date and the chosen deadline date so workload is measured against actual time left.
+- **Urgency & Priority Rule:** Combines remaining days before the deadline with the selected difficulty level (`Easy`, `Medium`, `Hard`) to classify urgency and priority level.
+- **Recommended Daily Study Hours Rule:** Distributes planned study hours across the available study days to produce a practical daily study recommendation.
+- **Persistence & Share Rule:** Saves valid calculated results locally (`SharedPreferences` / `JSONArray`) for retrieval in `HistoryActivity`, and formats a concise summary for Android Share Intent without personal data by default.
+
+## Testing Evidence (8 Test Cases)
+All 8 test cases (4 normal, 2 boundary, and 2 invalid input cases) were executed on the running application:
+
+| Test ID | Category | Input | Expected Result | Actual Result | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **TC01** | Normal | Assignment Name: `Lab Report 1`, Subject: `ICT602`, Deadline: `2026-12-10`, Study Hours: `6`, Difficulty: `Medium` | Calculates remaining time, urgency, priority level, and recommended daily study hours; saves record to History | Displayed accurate calculation results and saved record to History | Pass |
+| **TC02** | Normal | Assignment Name: `Final Proposal`, Subject: `ICT504`, Deadline: `2026-12-04`, Study Hours: `10`, Difficulty: `Hard` | Assigns high urgency and priority level with higher recommended daily study hours | Displayed high urgency/priority and accurate daily study recommendation | Pass |
+| **TC03** | Normal | Assignment Name: `Tutorial Exercise`, Subject: `MAT433`, Deadline: `2026-12-25`, Study Hours: `4`, Difficulty: `Easy` | Assigns normal/low urgency and realistic daily study hours | Displayed low urgency and accurate daily study hours | Pass |
+| **TC04** | Normal | Open `History` screen to view saved record, then click `Share Result` on Main screen | History retrieves and displays saved record; Share intent opens with concise study summary without personal data | Saved record displayed in History and Android Share sheet opened with concise summary | Pass |
+| **TC05** | Boundary | Assignment Name: `Quick Revision`, Subject: `CSC520`, Deadline: `2026-12-05`, Study Hours: `1` (minimum valid boundary), Difficulty: `Easy` | Accepts `1` hour as valid input and calculates daily study hours accurately | Input accepted and result calculated accurately without error | Pass |
+| **TC06** | Boundary | Assignment Name: `Capstone Project`, Subject: `ICT602`, Deadline: `2026-12-15`, Study Hours: `24` (maximum valid boundary), Difficulty: `Hard` | Accepts `24` hours as valid input and calculates daily study hours accurately | Input accepted and result calculated accurately without error | Pass |
+| **TC07** | Invalid | Assignment Name: `""` (blank), Subject: `ICT602`, Deadline: `2026-12-10`, Study Hours: `5`, Difficulty: `Medium` | Rejects blank input with specific error message; does not save record or crash app | Specific validation message displayed; no record saved and app remained stable | Pass |
+| **TC08** | Invalid | Assignment Name: `Quiz Prep`, Subject: `LCC401`, Deadline: `2026-12-10`, Study Hours: `0` or `25` (out of range), Difficulty: `Medium` | Rejects out-of-range study hours with specific guidance; does not save record or crash app | Specific validation guidance displayed; no record saved and app remained stable | Pass |
 
 ## Screenshots Phone
 - <img width="420" height="767" alt="Screenshot 2026-12-02 072825" src="https://github.com/user-attachments/assets/a4c35bf9-f9d3-4ca5-b21c-ee2db48527f2" />
@@ -61,8 +78,8 @@ All 8 test cases (4 normal, 2 boundary, and 2 invalid input cases) are executed 
 - Time-until-deadline calculations rely on the current date and time set on the device.
 
 ## Student & Submission Links
-- **Student Name:** [MUHAMMAD FARID IMRAN BIN ABDUL AZIZ]
-- **Student Number:** [2025227566]
-- **Group & Programme Code:** [CS2703B1 / CS270]
-- **GitHub Repository:** [https://github.com/faridimran2005/SmartStudyPlanner]
-- **Copyright:** `© 2026 Smart Study Planner. Developed for acedemic purposes. All rights reserved.
+- **Student Name:** MUHAMMAD FARID IMRAN BIN ABDUL AZIZ
+- **Student Number:** 2025227566
+- **Group & Programme Code:** CS2703B1 / CS270
+- **GitHub Repository:** https://github.com/faridimran2005/SmartStudyPlanner
+- **Copyright:** © 2026 Smart Study Planner. Developed for academic purposes. All rights reserved.
