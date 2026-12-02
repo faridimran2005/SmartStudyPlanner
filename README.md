@@ -1,9 +1,15 @@
 # Smart Study Planner
 
-**Smart Study Planner** is a native Android utility application developed for **ICT602 Mobile Technology and Development** to help students organize assignments, estimate remaining time until deadlines, determine urgency and priority levels, and calculate recommended daily study hours.
+An Android application that helps students organise assignments,
+understand deadline urgency, and estimate how much study time they
+should spend each day.
 
 ## Problem, Target User & Overview
-- **Problem:** Students often struggle to estimate whether their available study time is realistic before an assignment deadline, leading to last-minute workload or missed priorities.
+- **Problem:** Students may have several assignments with different deadlines,
+difficulty levels, and estimated workloads. Without a simple planning
+tool, it can be difficult to identify urgent assignments and decide how
+much time to allocate each day. Smart Study Planner provides a simple way to enter assignment details
+and receive a study recommendation based on the deadline and difficulty.
 - **Target User:** University/college students managing multiple subjects, deadlines, and daily study schedules.
 - **Core Rule-Based Processing:** Evaluates assignment inputs (name, subject, deadline, study hours `1–24`, and difficulty level) to produce actionable outputs such as remaining time/days, urgency status, priority level, and recommended daily study hours.
 
@@ -59,4 +65,4 @@ All 8 test cases (4 normal, 2 boundary, and 2 invalid input cases) are executed 
 - **Student Number:** [2025227566]
 - **Group & Programme Code:** [CS2703B1 / CS270]
 - **GitHub Repository:** [https://github.com/faridimran2005/SmartStudyPlanner]
-- **Copyright:** `© 2026 [MUHAMMAD FARID IMRAN BIN ABDUL AZIZ / 2025227566]. All rights reserved.
+- **Copyright:** `© 2026 Smart Study Planner. Developed for acedemic purposes. All rights reserved.
