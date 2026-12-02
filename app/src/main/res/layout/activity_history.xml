@@ -63,10 +63,10 @@
                 android:id="@+id/tvHistory"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="#FFFFFF"
+                android:background="#172B4D"
                 android:padding="16dp"
                 android:text="Loading history..."
-                android:textColor="#334155"
+                android:textColor="#FFFFFF"
                 android:textSize="15sp"
                 android:lineSpacingExtra="5dp" />
 
@@ -78,7 +78,7 @@
         android:layout_height="62dp"
         android:orientation="horizontal"
         android:gravity="center"
-        android:background="#FFFFFF"
+        android:background="#172B4D"
         android:elevation="8dp">
 
         <TextView
@@ -88,7 +88,7 @@
             android:layout_weight="1"
             android:gravity="center"
             android:text="⌂&#10;Home"
-            android:textColor="#64748B"
+            android:textColor="#FFFFFF"
             android:textSize="13sp" />
 
         <TextView
@@ -99,7 +99,7 @@
             android:gravity="center"
             android:text="▤&#10;History"
             android:textStyle="bold"
-            android:textColor="#176B87"
+            android:textColor="#FFFFFF"
             android:textSize="13sp" />
 
         <TextView
@@ -109,7 +109,7 @@
             android:layout_weight="1"
             android:gravity="center"
             android:text="ⓘ&#10;About"
-            android:textColor="#64748B"
+            android:textColor="#FFFFFF"
             android:textSize="13sp" />
 
     </LinearLayout>
