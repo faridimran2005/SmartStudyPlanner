@@ -62,15 +62,14 @@ All 8 test cases (4 normal, 2 boundary, and 2 invalid input cases) were executed
 | **TC08** | Invalid | Assignment: `SQL Lab`, Subject: `ICT504`, Deadline: `+3 days`, Study Hours: `0` or `25` (or blank), Difficulty: `Medium` | App does not crash; displays error message `"Study hours must be between 1 and 24"` on `etStudyHours`, and no new record is saved. | App remained stable without crashing; displayed `"Study hours must be between 1 and 24"` on `etStudyHours` and saved no new record. | Pass |
 
 ## Screenshots Phone
-- <img width="420" height="767" alt="Screenshot 2026-12-02 072825" src="https://github.com/user-attachments/assets/a4c35bf9-f9d3-4ca5-b21c-ee2db48527f2" />
-- <img width="400" height="776" alt="Screenshot 2026-12-02 073049" src="https://github.com/user-attachments/assets/47d495e8-0989-420a-a105-cede4fcfce50" />
-
-- <img width="390" height="762" alt="Screenshot 2026-12-02 073116" src="https://github.com/user-attachments/assets/dcab1c3e-6e15-4858-973c-a106526df6b9" />
+- <img width="420" height="767" alt="Screenshot 1" src="./Screenshot_20261202_230801.png" />
+- <img width="400" height="776" alt="Screenshot 2" src="./Screenshot_20261202_230830.png" />
+- <img width="390" height="762" alt="Screenshot 3" src="./Screenshot_20261202_230859.png" />
 
 ## Screenshots Tablet
-- <img width="1292" height="818" alt="Screenshot 2026-12-02 090645" src="https://github.com/user-attachments/assets/28e3c967-570d-4cbe-a96c-05112fa38aff" />
-- <img width="1298" height="805" alt="Screenshot 2026-12-02 090738" src="https://github.com/user-attachments/assets/1b225a41-14ae-4cb9-baa1-3f5f3d54ca70" />
-- <img width="1261" height="795" alt="Screenshot 2026-12-02 090814" src="https://github.com/user-attachments/assets/1cb7669c-5bba-4335-b14b-c672208180a1" />
+- <img width="1292" height="818" alt="Screenshot 4" src="./Screenshot_20261202_234235.png" />
+- <img width="1298" height="805" alt="Screenshot 5" src="./Screenshot_20261202_234311.png" />
+- <img width="1261" height="795" alt="Screenshot 6" src="./Screenshot_20261202_234409.png" />
 
 ## Known Limitations
 - Records are stored locally on the device via `SharedPreferences` rather than a cloud database or multi-device sync.
